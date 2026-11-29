@@ -1,5 +1,3 @@
-# Alejo Ortega
-
 ![Alejo Ortega — Software Engineer](brand/Alejo-Ortega-LinkedIn.png)
 
 [Portfolio](https://alejo-ortega.xyz) · [LinkedIn](https://linkedin.com/in/alejo-ortega)
